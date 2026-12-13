@@ -1,16 +1,22 @@
 ```text
-Accueil (Site vitrine)
+En-tête : Logo (Accueil) | Nous suivre sur les réseaux sociaux | Plan du site | Trouver un sentier
+
+Accueil (Site vitrine) 
 ├── Association
 │   ├── Présentation de l'association
 │   ├── Histoire de l'association
+    ├── Partenaires
 │   ├── Le bureau et les bénévoles
+        └── Devenir bénévole
 │   ├── Adhérer à l'association
 │   │   └── Tarifs d'adhésion
+        └── Faire un don
 │   └── Nous contacter
 │       └── Plan d'accès au local
 ├── Actualités
-├── Agenda des sorties
+    └── Agenda des sorties
 │   └── S'inscrire à une sortie (Lien passerelle vers l'application)
+    └── Récits de sorties passées   
 ├── Trouver un sentier (Lien passerelle vers l'application)
 │   ├── Liste des sentiers
 │   │   ├── Rechercher un sentier par son nom
@@ -26,13 +32,11 @@ Accueil (Site vitrine)
     ├── Questions fréquentes
     ├── Covoiturage vers les départs
     ├── Numéros d'urgence
-    ├── Récits de sorties passées
     ├── Forum des randonneurs
-    ├── Boutique de l'association
-    ├── Devenir bénévole
-    └── Faire un don
+    └──  Boutique de l'association
+    
 
-Pied de page : Nous contacter | Plan d'accès au local | Mentions légales | Politique de confidentialité | Déclaration d'accessibilité | Partenaires | Nous suivre sur les réseaux sociaux | Plan du site
+Pied de page : Nous contacter | Mentions légales | Politique de confidentialité | Déclaration d'accessibilité  
 ```
 
 ## Liens de jonction entre le site vitrine et l'application
